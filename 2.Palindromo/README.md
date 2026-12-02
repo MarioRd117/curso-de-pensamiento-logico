@@ -1,4 +1,4 @@
-# Detector de palíndromos
+# 2. Detector de palíndromos
 
 Este es el segundo proyecto de mi curso de Pensamiento Lógico. Pide una palabra o frase y comprueba si se lee igual de izquierda a derecha que de derecha a izquierda. Para compararla, quita los espacios y convierte el texto a minúsculas.
 
