@@ -1,6 +1,6 @@
 # Detector de palíndromos
 
-Este proyecto pide una palabra o frase y comprueba si se lee igual de izquierda a derecha que de derecha a izquierda. Para compararla, quita los espacios y convierte el texto a minúsculas.
+Este es el segundo proyecto de mi curso de Pensamiento Lógico. Pide una palabra o frase y comprueba si se lee igual de izquierda a derecha que de derecha a izquierda. Para compararla, quita los espacios y convierte el texto a minúsculas.
 
 ## Cómo ejecutarlo
 
