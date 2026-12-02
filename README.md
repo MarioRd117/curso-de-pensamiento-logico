@@ -15,3 +15,7 @@ La calculadora aplica estos fundamentos para convertir la edad de un perro, ingr
 ## Uso
 
 Ejecuta `Calculadora_edad_canina.py` con Python. Ingresa `A` para indicar la edad en años o `M` para indicarla en meses; luego escribe la edad del perro.
+
+## Segundo proyecto: Palíndromo
+
+El segundo ejercicio del curso está en la carpeta [`palindromo/`](./palindromo/). Consulta su [README](./palindromo/README.md) para conocer cómo ejecutarlo y lo aprendido sobre navegador, Node.js y la consola.
